@@ -154,4 +154,4 @@ See [Azure Setup Guide](docs/azure-setup.md) for detailed instructions on provis
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE).
